@@ -1,6 +1,6 @@
 {
   "name": "flyctl",
-  "description": "A convenient Node.js wrapper to interact with fly.io",
+  "description": "Convenient Node.js wrapper around the flyctl CLI to manage Fly.io apps, machines, and deploys.",
   "homepage": "https://github.com/kikobeats/flyctl",
   "version": "1.2.9",
   "exports": {
@@ -20,9 +20,16 @@
     "url": "https://github.com/kikobeats/flyctl/issues"
   },
   "keywords": [
+    "apps",
+    "cli",
+    "deploy",
+    "devops",
     "fly",
+    "fly-io",
     "flyctl",
-    "flyio"
+    "flyio",
+    "machines",
+    "wrapper"
   ],
   "dependencies": {
     "binary-version-check-cli": "~4.1.0",
@@ -73,6 +80,7 @@
   },
   "nano-staged": {
     "*.js": [
+      "npx @kikobeats/prettier-standard",
       "standard --fix"
     ],
     "package.json": [
